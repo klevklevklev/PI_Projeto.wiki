@@ -21,16 +21,18 @@ Otimizar a coleta, a organização e o gerenciamento dos dados dos clientes, pro
 
 <h2 dir="ltr" style="">Objetivos específicos</h2>
 
-Desenvolver um ambiente digital para realização e acompanhamento de pedidos por delivery;
-Facilitar a visualização e a aquisição dos produtos disponíveis;
-Centralizar os dados dos clientes e dos pedidos;
-Organizar informações relevantes para a gestão da empresa;
-Melhorar a comunicação entre a empresa e seus clientes;
-Possibilitar o armazenamento do histórico de pedidos;
-Permitir o registro de avaliações e feedbacks;
-Auxiliar a empresa na identificação dos hábitos de compra dos consumidores, para criar mecanismos de fidelização;
-Apoiar ações de marketing direcionadas;
-Integrar, sempre que possível, informações das ferramentas digitais já utilizadas pela empresa.
+<ul dir="ltr" style="">
+<li>Desenvolver um ambiente digital para realização e acompanhamento de pedidos por delivery;</li>
+<li>Facilitar a visualização e a aquisição dos produtos disponíveis;</li>
+<li>Centralizar os dados dos clientes e dos pedidos;</li>
+<li>Organizar informações relevantes para a gestão da empresa;</li>
+<li>Melhorar a comunicação entre a empresa e seus clientes;</li>
+<li>Possibilitar o armazenamento do histórico de pedidos;</li>
+<li>Permitir o registro de avaliações e feedbacks;</li>
+<li>Auxiliar a empresa na identificação dos hábitos de compra dos consumidores, para criar mecanismos de fidelização;</li>
+<li>Apoiar ações de marketing direcionadas;</li>
+<li>Integrar, sempre que possível, informações das ferramentas digitais já utilizadas pela empresa.</li>
+</ul>
 
 </body>
 </html>
