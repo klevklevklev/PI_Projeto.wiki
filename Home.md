@@ -17,8 +17,8 @@ Agosto de 2026</p>
 <p dir="ltr" style="">A plataforma foi dividida em três frentes, cada uma com até três estudantes:</p>
 
 <div dir="ltr" style="">
-Equipe | Integrantes | Foco
--- | -- | --
+Equipe, Integrantes e Foco
+
 Internet | Ana Clara, André Luiz, Pedro Homem | Público em geral: clientes e visitantes;
 
 Intranet | Kleverson Silva, Guilherme Barbosa, Felipe Rodrigues | Funcionários da empresa, com acesso restrito por login e senha;
