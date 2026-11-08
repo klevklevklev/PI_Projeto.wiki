@@ -42,4 +42,3 @@ A plataforma foi dividida em três frentes, cada uma com até três estudantes:
 6. [Perfis de usuários]
 7. [Requisitos funcionais]
 8. [Requisitos não funcionais]
-9. [Etapas do projeto e status]
