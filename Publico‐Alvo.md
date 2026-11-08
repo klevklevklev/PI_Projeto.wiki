@@ -1,4 +1,3 @@
-# Público-alvo
 
 ## Público externo
 
