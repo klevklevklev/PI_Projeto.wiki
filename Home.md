@@ -34,12 +34,12 @@ A plataforma foi dividida em três frentes, cada uma com até três estudantes:
 
 ## Navegação
 
-1. [Organização parceira](Organizacao-Parceira)
-2. [Problema e objetivos](Problema-e-Objetivos)
-3. [Público-alvo](Publico-Alvo)
-4. [Proposta da solução](Proposta-da-Solucao)
-5. [Internet, Intranet e Extranet](Internet-Intranet-Extranet)
-6. [Perfis de usuários](Perfis-de-Usuarios)
-7. [Requisitos funcionais](Requisitos-Funcionais)
-8. [Requisitos não funcionais](Requisitos-Nao-Funcionais)
-9. [Etapas do projeto e status](Etapas-do-Projeto)
+1. [Organização parceira]
+2. [Problema e objetivos]
+3. [Público-alvo]
+4. [Proposta da solução]
+5. [Internet, Intranet e Extranet]
+6. [Perfis de usuários]
+7. [Requisitos funcionais]
+8. [Requisitos não funcionais]
+9. [Etapas do projeto e status]
