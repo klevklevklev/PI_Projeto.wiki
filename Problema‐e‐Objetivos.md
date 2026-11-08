@@ -1,6 +1,8 @@
+<html>
+<body>
 
+<!--StartFragment--><h1 dir="ltr" style="">Problema identificado e objetivos</h1>
 
-Problema identificado e objetivos
 Problema identificado
 
 A análise realizada na empresa apontou problemas ligados principalmente à gestão de informações e ao relacionamento com os clientes. Os principais desafios são:
@@ -23,3 +25,6 @@ Permitir o registro de avaliações e feedbacks;
 Auxiliar a empresa na identificação dos hábitos de compra dos consumidores, para criar mecanismos de fidelização;
 Apoiar ações de marketing direcionadas;
 Integrar, sempre que possível, informações das ferramentas digitais já utilizadas pela empresa.
+
+</body>
+</html>
