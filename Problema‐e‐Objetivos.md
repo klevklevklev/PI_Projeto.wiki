@@ -3,13 +3,16 @@
 
 <!--StartFragment--><h1 dir="ltr" style="">Problema identificado e objetivos</h1>
 
-Problema identificado
+<h2 dir="ltr" style="">Problema identificado</h2>
 
-A análise realizada na empresa apontou problemas ligados principalmente à gestão de informações e ao relacionamento com os clientes. Os principais desafios são:
+<p dir="ltr" style=""> A análise realizada na empresa apontou problemas ligados principalmente à gestão de informações e ao relacionamento com os clientes. Os principais desafios são: </p> 
 
-dificuldade de fidelização dos consumidores;
-má gestão dos dados dos clientes;
-descentralização de ferramentas.
+<ul dir="ltr" style="">
+<li>dificuldade de fidelização dos consumidores;</li>
+<li>má gestão dos dados dos clientes;</em>;</li>
+<li>descentralização de ferramentas.</em>;</li>
+</ul>
+
 Objetivo geral
 
 Otimizar a coleta, a organização e o gerenciamento dos dados dos clientes, promovendo maior eficiência na fidelização dos consumidores e possibilitando ações de marketing mais estratégicas e personalizadas. Busca-se também centralizar as ferramentas digitais já utilizadas pela empresa em uma única plataforma, facilitando o gerenciamento das informações, aprimorando a comunicação entre empresa e clientes e contribuindo para uma gestão mais eficiente do negócio.
