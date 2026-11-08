@@ -17,7 +17,8 @@
 
 Otimizar a coleta, a organização e o gerenciamento dos dados dos clientes, promovendo maior eficiência na fidelização dos consumidores e possibilitando ações de marketing mais estratégicas e personalizadas. Busca-se também centralizar as ferramentas digitais já utilizadas pela empresa em uma única plataforma, facilitando o gerenciamento das informações, aprimorando a comunicação entre empresa e clientes e contribuindo para uma gestão mais eficiente do negócio.
 
-Objetivos específicos
+<h2 dir="ltr" style="">Objetivos específicos</h2>
+
 Desenvolver um ambiente digital para realização e acompanhamento de pedidos por delivery;
 Facilitar a visualização e a aquisição dos produtos disponíveis;
 Centralizar os dados dos clientes e dos pedidos;
