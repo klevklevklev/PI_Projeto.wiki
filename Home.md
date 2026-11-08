@@ -19,9 +19,11 @@ Agosto de 2026</p>
 <div dir="ltr" style="">
 Equipe | Integrantes | Foco
 -- | -- | --
-Internet | Ana Clara, André Luiz, Pedro Homem | Público em geral: clientes e visitantes
-Intranet | Kleverson Silva, Guilherme Barbosa, Felipe Rodrigues | Funcionários da empresa, com acesso restrito por login e senha
-Extranet | Denis Lima, Julia Santos, Lucas França | Usuários externos autorizados: fornecedores, entregadores e parceiros
+Internet | Ana Clara, André Luiz, Pedro Homem | Público em geral: clientes e visitantes;
+
+Intranet | Kleverson Silva, Guilherme Barbosa, Felipe Rodrigues | Funcionários da empresa, com acesso restrito por login e senha;
+
+Extranet | Denis Lima, Julia Santos, Lucas França | Usuários externos autorizados: fornecedores, entregadores e parceiros.
 
 </div>
 
