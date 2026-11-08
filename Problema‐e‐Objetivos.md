@@ -15,7 +15,9 @@
 
 <h2 dir="ltr" style="">Objetivo geral</h2>
 
+<p dir="ltr" style="">
 Otimizar a coleta, a organização e o gerenciamento dos dados dos clientes, promovendo maior eficiência na fidelização dos consumidores e possibilitando ações de marketing mais estratégicas e personalizadas. Busca-se também centralizar as ferramentas digitais já utilizadas pela empresa em uma única plataforma, facilitando o gerenciamento das informações, aprimorando a comunicação entre empresa e clientes e contribuindo para uma gestão mais eficiente do negócio.
+</p> 
 
 <h2 dir="ltr" style="">Objetivos específicos</h2>
 
