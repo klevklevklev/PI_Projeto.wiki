@@ -1,8 +1,6 @@
 <html>
 <body>
 
-<!--StartFragment--><h1 dir="ltr" style="">Público-alvo</h1>
-
 <h2 dir="ltr" style="">Público externo</h2>
 
 <p dir="ltr" style="">Consumidores, majoritariamente com faixa etária entre 35 e 60 anos, que buscam praticidade, qualidade e facilidade durante o processo de compra.</p>
